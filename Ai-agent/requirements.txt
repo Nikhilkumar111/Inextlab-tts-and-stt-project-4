@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+deepgram-sdk==5.3.2
+python-dotenv
+python-multipart
